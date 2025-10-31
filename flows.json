@@ -8,6 +8,766 @@
         "env": []
     },
     {
+        "id": "31ae4ff7eda93dc5",
+        "type": "tab",
+        "label": "Shell Lease Plan - Green Car",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "4ae9e849b3b14ee8",
+        "type": "subflow",
+        "name": "Decrypt Message",
+        "info": "",
+        "category": "",
+        "in": [
+            {
+                "x": 120,
+                "y": 240,
+                "wires": [
+                    {
+                        "id": "bc7fd6877814f75b"
+                    }
+                ]
+            }
+        ],
+        "out": [
+            {
+                "x": 1860,
+                "y": 240,
+                "wires": [
+                    {
+                        "id": "4640a517c281a51d",
+                        "port": 0
+                    }
+                ]
+            }
+        ],
+        "env": [],
+        "meta": {},
+        "color": "#DDAA99"
+    },
+    {
+        "id": "aeacfe1b2af56d53",
+        "type": "group",
+        "z": "4ae9e849b3b14ee8",
+        "name": "Decryption",
+        "style": {
+            "label": true,
+            "fill": "#e3f3d3"
+        },
+        "nodes": [
+            "5bdc22b97a373858",
+            "4e28916261660706",
+            "9c171768349b40e3",
+            "0e9dacecac3f2f99",
+            "47eb73b30cb1a2bc",
+            "2d6badf472fedd0e",
+            "ac6b58e6d02f84d7",
+            "4f95e6ae66f425cc",
+            "bc7fd6877814f75b",
+            "4640a517c281a51d",
+            "65f59fd2ccadaf8d"
+        ],
+        "x": 174,
+        "y": 119,
+        "w": 1632,
+        "h": 162
+    },
+    {
+        "id": "c0469a7c0c21b812",
+        "type": "group",
+        "z": "31ae4ff7eda93dc5",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "abc1b3f2ad8d3e0e",
+            "ee86459805f154f5",
+            "8d11365a288b9699",
+            "6692d98b39a9de68",
+            "4de2f91925becb65",
+            "0e59f0914985dffe",
+            "207a7e6c2e2b0288",
+            "9010fb08a98169f8",
+            "4f6288735e28e50e",
+            "60a6c6761b18d298",
+            "3cf3a7b6454c2d98",
+            "a2944dffa0e20572",
+            "8fe5689781dfa9a6",
+            "fb67c4ba35549899",
+            "56984cdee21a2443",
+            "82aefa686b8d4b6b",
+            "e956528b2fcc8445",
+            "dad67117b53f58ed",
+            "5b8959aee98aa0de",
+            "7a673fb87d542e96",
+            "f14483c8359ae29d",
+            "77534c72e8f31d2d",
+            "a7144be159d8734b",
+            "7e98648de59dba5e",
+            "52134f6cc4e39380"
+        ],
+        "x": 2454,
+        "y": 1439,
+        "w": 1292,
+        "h": 742
+    },
+    {
+        "id": "4d87af27370d200a",
+        "type": "group",
+        "z": "31ae4ff7eda93dc5",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "f802796f4cad6198",
+            "fc873efbf2e565db",
+            "2727fa047a1165c2",
+            "92710fb50124fe83",
+            "aa343183fc145193",
+            "c379f705bfe6bec1",
+            "a0d85d1502c6a739",
+            "3a80c474d180abc9",
+            "15413f60363e7f56",
+            "96ae2edfe95c9a3b",
+            "79bfe83546c72161",
+            "329d7df62c57636e",
+            "78aa4b3a9964b308",
+            "e1f7e983cc54c058",
+            "e80de94f418ab1b3",
+            "bc7406d0964ede44",
+            "23e5787e0645ba20",
+            "7e811bfe10233f57",
+            "a462f67a4974dc6f",
+            "c5f260d297a86619",
+            "63d30b0cfaac708b",
+            "ce5978fb26c4cfe7",
+            "fc6c484fba89986e",
+            "bc3d56da6e2edd18",
+            "5d93e134d2a12721"
+        ],
+        "x": 2434,
+        "y": 539,
+        "w": 1352,
+        "h": 742
+    },
+    {
+        "id": "eda8c02d8ad4fa7e",
+        "type": "group",
+        "z": "31ae4ff7eda93dc5",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "09f092c8f8016fc0",
+            "8fd8076ab26dfe03",
+            "27a3ccbed8680916",
+            "2bca3f91db02060c",
+            "242e0444838b4eda",
+            "7428ee6631aeac1c",
+            "400e973e55ff239a",
+            "5e0e4c157d593944",
+            "f554a6345beb7947",
+            "2f075c1092717e50",
+            "3d235ead9fde0c2b",
+            "c67b0f85045fead8",
+            "55944f2fb620f744",
+            "269c36f65dff1f2f",
+            "cad14213bce362fb",
+            "e9a5968a91203e47"
+        ],
+        "x": 2434,
+        "y": 39,
+        "w": 1212,
+        "h": 482
+    },
+    {
+        "id": "7109ae25acc6ae6b",
+        "type": "group",
+        "z": "31ae4ff7eda93dc5",
+        "name": "Listen to files from NATS",
+        "style": {
+            "label": true,
+            "color": "#000000"
+        },
+        "nodes": [
+            "e0b5fb13bbef6dd6",
+            "18c80a7bd083653d",
+            "ba36172237fe6d86",
+            "9bf7c71a332cedfb",
+            "728408b100db1abc",
+            "6dfe71ebd1c82f21",
+            "cff911f998641cb0",
+            "f49eb0f7fcdd4702",
+            "063116e47823108b",
+            "d8a551148e293071",
+            "9bd8de9717c15698"
+        ],
+        "x": 174,
+        "y": 39,
+        "w": 1072,
+        "h": 182
+    },
+    {
+        "id": "a425c09f297fd936",
+        "type": "group",
+        "z": "31ae4ff7eda93dc5",
+        "name": "Read file from S3",
+        "style": {
+            "label": true,
+            "color": "#000000"
+        },
+        "nodes": [
+            "b5a5457b6d3f5376",
+            "d37f93428eef6a6a",
+            "396e45ca6906d35e",
+            "33159f3cb790daf2",
+            "a7c7d6021e7ac4eb",
+            "a81d9b1b01901d3f"
+        ],
+        "x": 894,
+        "y": 459,
+        "w": 912,
+        "h": 142
+    },
+    {
+        "id": "8eb679fddebe4b3d",
+        "type": "group",
+        "z": "31ae4ff7eda93dc5",
+        "name": "Read file from S3",
+        "style": {
+            "label": true,
+            "color": "#000000"
+        },
+        "nodes": [
+            "22f3703daaada7bb",
+            "d0ddb8f98fe17f88",
+            "0034f171d855727b",
+            "ad8e3faa0677b89c",
+            "fc288942f75b49cf",
+            "4ff7e869776f7236"
+        ],
+        "x": 874,
+        "y": 1239,
+        "w": 852,
+        "h": 142
+    },
+    {
+        "id": "546f2e3c11bd24af",
+        "type": "group",
+        "z": "31ae4ff7eda93dc5",
+        "name": "Read file from S3",
+        "style": {
+            "label": true,
+            "color": "#000000"
+        },
+        "nodes": [
+            "cf7b18a4d54ce61c",
+            "e0fcbc5cd5aa6302",
+            "8575b12a50bd5f3d",
+            "92452666136d8afa",
+            "e58083c46420c229",
+            "4f2e6f2a14a73a6e"
+        ],
+        "x": 894,
+        "y": 659,
+        "w": 912,
+        "h": 162
+    },
+    {
+        "id": "f168d0520724356d",
+        "type": "group",
+        "z": "31ae4ff7eda93dc5",
+        "name": "Read file from S3",
+        "style": {
+            "label": true,
+            "color": "#000000"
+        },
+        "nodes": [
+            "a9fb143b50420306",
+            "8fac31d5a48c943f",
+            "92ffe5d8f4ecae82",
+            "9d8db5ac4a1aa13d",
+            "b113352f674e6153",
+            "f3a92e8ecd0a10c3"
+        ],
+        "x": 874,
+        "y": 1439,
+        "w": 872,
+        "h": 162
+    },
+    {
+        "id": "3a39b263a7f80dab",
+        "type": "junction",
+        "z": "31ae4ff7eda93dc5",
+        "x": 300,
+        "y": 360,
+        "wires": [
+            [
+                "db841f239214e384"
+            ]
+        ]
+    },
+    {
+        "id": "728408b100db1abc",
+        "type": "junction",
+        "z": "31ae4ff7eda93dc5",
+        "g": "7109ae25acc6ae6b",
+        "x": 1200,
+        "y": 180,
+        "wires": [
+            [
+                "3a39b263a7f80dab"
+            ]
+        ]
+    },
+    {
+        "id": "396e45ca6906d35e",
+        "type": "junction",
+        "z": "31ae4ff7eda93dc5",
+        "g": "a425c09f297fd936",
+        "x": 1780,
+        "y": 500,
+        "wires": [
+            [
+                "9f0edcc7b1f64fb2"
+            ]
+        ]
+    },
+    {
+        "id": "173f7a9fe40ae305",
+        "type": "junction",
+        "z": "31ae4ff7eda93dc5",
+        "x": 1880,
+        "y": 1540,
+        "wires": [
+            [
+                "8d11365a288b9699"
+            ]
+        ]
+    },
+    {
+        "id": "063116e47823108b",
+        "type": "junction",
+        "z": "31ae4ff7eda93dc5",
+        "g": "7109ae25acc6ae6b",
+        "x": 1200,
+        "y": 160,
+        "wires": [
+            [
+                "1812464afa6c381d"
+            ]
+        ]
+    },
+    {
+        "id": "e9a5968a91203e47",
+        "type": "junction",
+        "z": "31ae4ff7eda93dc5",
+        "g": "eda8c02d8ad4fa7e",
+        "x": 2760,
+        "y": 220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "0034f171d855727b",
+        "type": "junction",
+        "z": "31ae4ff7eda93dc5",
+        "g": "8eb679fddebe4b3d",
+        "x": 1700,
+        "y": 1280,
+        "wires": [
+            [
+                "173f7a9fe40ae305"
+            ]
+        ]
+    },
+    {
+        "id": "8575b12a50bd5f3d",
+        "type": "junction",
+        "z": "31ae4ff7eda93dc5",
+        "g": "546f2e3c11bd24af",
+        "x": 1780,
+        "y": 700,
+        "wires": [
+            [
+                "9f0edcc7b1f64fb2"
+            ]
+        ]
+    },
+    {
+        "id": "1812464afa6c381d",
+        "type": "junction",
+        "z": "31ae4ff7eda93dc5",
+        "x": 220,
+        "y": 360,
+        "wires": [
+            [
+                "95612a8573b96717"
+            ]
+        ]
+    },
+    {
+        "id": "9f0edcc7b1f64fb2",
+        "type": "junction",
+        "z": "31ae4ff7eda93dc5",
+        "x": 1960,
+        "y": 640,
+        "wires": [
+            [
+                "2727fa047a1165c2"
+            ]
+        ]
+    },
+    {
+        "id": "92ffe5d8f4ecae82",
+        "type": "junction",
+        "z": "31ae4ff7eda93dc5",
+        "g": "f168d0520724356d",
+        "x": 1720,
+        "y": 1500,
+        "wires": [
+            [
+                "173f7a9fe40ae305"
+            ]
+        ]
+    },
+    {
+        "id": "8b0555a0cd1588b7",
+        "type": "NATS server",
+        "host": "bfy-nats1.benify.net",
+        "port": "4222",
+        "key": "/etc/certs/nodered-key.pem",
+        "cert": "/etc/certs/nodered-cert.pem",
+        "creds": "/etc/certs/nodered.creds"
+    },
+    {
+        "id": "a7927262fbe13cdc",
+        "type": "S3 server",
+        "endpoint": "https://gn203storas3.benify.net/",
+        "bucketName": "fpsbfy",
+        "accessKeyId": "22I35142817OPGN33UJH",
+        "secretAccessKey": "p4jX23_coNjPcU694bsi0PtR4zRpOtPm4bq3uq9B",
+        "region": "eu-north-1"
+    },
+    {
+        "id": "5bdc22b97a373858",
+        "type": "http request",
+        "z": "4ae9e849b3b14ee8",
+        "g": "aeacfe1b2af56d53",
+        "name": "get secretkeys metadata",
+        "method": "GET",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "https://vault.prod.benify.net/v1/kvv2/data/bfy/node-red/pgp/shell",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "bearer",
+        "senderr": false,
+        "headers": [],
+        "x": 810,
+        "y": 240,
+        "wires": [
+            [
+                "4f95e6ae66f425cc",
+                "4e28916261660706"
+            ]
+        ]
+    },
+    {
+        "id": "4e28916261660706",
+        "type": "change",
+        "z": "4ae9e849b3b14ee8",
+        "g": "aeacfe1b2af56d53",
+        "name": "get secretkeys",
+        "rules": [
+            {
+                "t": "set",
+                "p": "keys.privateKey",
+                "pt": "msg",
+                "to": "payload.data.data.privatepgpkey-node-red14",
+                "tot": "msg"
+            },
+            {
+                "t": "set",
+                "p": "keys.publicKey",
+                "pt": "msg",
+                "to": "payload.data.data.publicpgpkey-node-red14",
+                "tot": "msg"
+            },
+            {
+                "t": "set",
+                "p": "keys.passphrase",
+                "pt": "msg",
+                "to": "payload.data.data.passphrase-node-red14",
+                "tot": "msg"
+            },
+            {
+                "t": "delete",
+                "p": "payload",
+                "pt": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1040,
+        "y": 240,
+        "wires": [
+            [
+                "ac6b58e6d02f84d7",
+                "9c171768349b40e3"
+            ]
+        ]
+    },
+    {
+        "id": "9c171768349b40e3",
+        "type": "change",
+        "z": "4ae9e849b3b14ee8",
+        "g": "aeacfe1b2af56d53",
+        "name": "set privatekey",
+        "rules": [
+            {
+                "t": "delete",
+                "p": "encryption",
+                "pt": "msg"
+            },
+            {
+                "t": "set",
+                "p": "encryption.encryptedMessage",
+                "pt": "msg",
+                "to": "encrypted.data",
+                "tot": "msg"
+            },
+            {
+                "t": "set",
+                "p": "encryption.receiverPrivateKey",
+                "pt": "msg",
+                "to": "keys.privateKey",
+                "tot": "msg"
+            },
+            {
+                "t": "set",
+                "p": "encryption.passphrase",
+                "pt": "msg",
+                "to": "keys.passphrase",
+                "tot": "msg"
+            },
+            {
+                "t": "delete",
+                "p": "encryption.rawText",
+                "pt": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1240,
+        "y": 240,
+        "wires": [
+            [
+                "2d6badf472fedd0e",
+                "0e9dacecac3f2f99"
+            ]
+        ]
+    },
+    {
+        "id": "47eb73b30cb1a2bc",
+        "type": "debug",
+        "z": "4ae9e849b3b14ee8",
+        "g": "aeacfe1b2af56d53",
+        "name": "debug decrypted message",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1540,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "2d6badf472fedd0e",
+        "type": "debug",
+        "z": "4ae9e849b3b14ee8",
+        "g": "aeacfe1b2af56d53",
+        "name": "debug private key",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1260,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "ac6b58e6d02f84d7",
+        "type": "debug",
+        "z": "4ae9e849b3b14ee8",
+        "g": "aeacfe1b2af56d53",
+        "name": "debug secretkeys",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 960,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "4f95e6ae66f425cc",
+        "type": "debug",
+        "z": "4ae9e849b3b14ee8",
+        "g": "aeacfe1b2af56d53",
+        "name": "debug secretmetadata",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 670,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "bc7fd6877814f75b",
+        "type": "change",
+        "z": "4ae9e849b3b14ee8",
+        "g": "aeacfe1b2af56d53",
+        "name": "set encrypted message",
+        "rules": [
+            {
+                "t": "set",
+                "p": "encrypted",
+                "pt": "msg",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 310,
+        "y": 240,
+        "wires": [
+            [
+                "65f59fd2ccadaf8d"
+            ]
+        ]
+    },
+    {
+        "id": "4640a517c281a51d",
+        "type": "change",
+        "z": "4ae9e849b3b14ee8",
+        "g": "aeacfe1b2af56d53",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "decrypted",
+                "pt": "msg",
+                "to": "$decodeUrlComponent(decrypted)",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1690,
+        "y": 240,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "65f59fd2ccadaf8d",
+        "type": "change",
+        "z": "4ae9e849b3b14ee8",
+        "g": "aeacfe1b2af56d53",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "encrypted.data",
+                "pt": "msg",
+                "to": "\"-----BEGIN PGP MESSAGE-----\\n\\n\" & encrypted.data & \"\\n-----END PGP MESSAGE-----\"",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 570,
+        "y": 240,
+        "wires": [
+            [
+                "5bdc22b97a373858"
+            ]
+        ]
+    },
+    {
+        "id": "0e9dacecac3f2f99",
+        "type": "PGP_DECRYPT",
+        "z": "4ae9e849b3b14ee8",
+        "g": "aeacfe1b2af56d53",
+        "name": "PGP_DECRYPT",
+        "x": 1470,
+        "y": 240,
+        "wires": [
+            [
+                "47eb73b30cb1a2bc",
+                "4640a517c281a51d"
+            ]
+        ]
+    },
+    {
         "id": "5e305f2853d8aba9",
         "type": "http in",
         "z": "8eb0112d9263e1fc",
@@ -61,5 +821,2120 @@
         "x": 430,
         "y": 100,
         "wires": []
+    },
+    {
+        "id": "abc1b3f2ad8d3e0e",
+        "type": "inject",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "Update Order",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "",
+        "topic": "Read Excel to JSON",
+        "payload": "",
+        "payloadType": "str",
+        "x": 2570,
+        "y": 1560,
+        "wires": [
+            [
+                "ee86459805f154f5"
+            ]
+        ]
+    },
+    {
+        "id": "ee86459805f154f5",
+        "type": "file in",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "read a spreadsheet file as binary buffer",
+        "filename": "C:\\Users\\felbem\\OneDrive - Benify\\Desktop\\EV Cars - Shell\\Step_8_Deliver and Terminations.xlsx",
+        "filenameType": "str",
+        "format": "",
+        "chunk": false,
+        "sendError": false,
+        "allProps": false,
+        "x": 2930,
+        "y": 1560,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "207a7e6c2e2b0288",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "",
+        "active": true,
+        "console": "false",
+        "complete": "payload.SheetNames",
+        "x": 3500,
+        "y": 1620,
+        "wires": []
+    },
+    {
+        "id": "9010fb08a98169f8",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "",
+        "active": true,
+        "console": "false",
+        "complete": "false",
+        "x": 3550,
+        "y": 1740,
+        "wires": []
+    },
+    {
+        "id": "4f6288735e28e50e",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3570,
+        "y": 1780,
+        "wires": []
+    },
+    {
+        "id": "60a6c6761b18d298",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "",
+        "active": true,
+        "console": "false",
+        "complete": "false",
+        "x": 3550,
+        "y": 1680,
+        "wires": []
+    },
+    {
+        "id": "3cf3a7b6454c2d98",
+        "type": "comment",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "Car delivery and terminations (Step 8)",
+        "info": "",
+        "x": 3030,
+        "y": 1480,
+        "wires": []
+    },
+    {
+        "id": "a2944dffa0e20572",
+        "type": "split",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "",
+        "splt": "\\n",
+        "spltType": "str",
+        "arraySplt": 1,
+        "arraySpltType": "len",
+        "stream": false,
+        "addname": "",
+        "x": 2970,
+        "y": 1800,
+        "wires": [
+            [
+                "5b8959aee98aa0de"
+            ]
+        ]
+    },
+    {
+        "id": "8fe5689781dfa9a6",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "debug 37",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3560,
+        "y": 1880,
+        "wires": []
+    },
+    {
+        "id": "fb67c4ba35549899",
+        "type": "http request",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "",
+        "method": "POST",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "https://internal-api.bfy.benify.net/legacy/order/v1/supplier/benefitOrder/update",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "basic",
+        "senderr": false,
+        "headers": [],
+        "x": 3190,
+        "y": 1880,
+        "wires": [
+            [
+                "7a673fb87d542e96"
+            ]
+        ]
+    },
+    {
+        "id": "f802796f4cad6198",
+        "type": "inject",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "Delete Order",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "",
+        "topic": "Read Excel to JSON",
+        "payload": "",
+        "payloadType": "str",
+        "x": 2550,
+        "y": 660,
+        "wires": [
+            [
+                "fc873efbf2e565db"
+            ]
+        ]
+    },
+    {
+        "id": "fc873efbf2e565db",
+        "type": "file in",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "read a spreadsheet file as binary buffer",
+        "filename": "C:\\Users\\felbem\\OneDrive - Benify\\Desktop\\EV Cars - Shell\\Step6_Cancelled.xlsx",
+        "filenameType": "str",
+        "format": "",
+        "chunk": false,
+        "sendError": false,
+        "allProps": false,
+        "x": 2910,
+        "y": 660,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a0d85d1502c6a739",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "complete": "payload.SheetNames",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3480,
+        "y": 720,
+        "wires": []
+    },
+    {
+        "id": "3a80c474d180abc9",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "",
+        "active": true,
+        "console": "false",
+        "complete": "false",
+        "x": 3530,
+        "y": 840,
+        "wires": []
+    },
+    {
+        "id": "15413f60363e7f56",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3530,
+        "y": 900,
+        "wires": []
+    },
+    {
+        "id": "96ae2edfe95c9a3b",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3530,
+        "y": 780,
+        "wires": []
+    },
+    {
+        "id": "79bfe83546c72161",
+        "type": "comment",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "Cancelled/Deleted orders (Step 6)",
+        "info": "",
+        "x": 3000,
+        "y": 580,
+        "wires": []
+    },
+    {
+        "id": "329d7df62c57636e",
+        "type": "split",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "",
+        "splt": "\\n",
+        "spltType": "str",
+        "arraySplt": 1,
+        "arraySpltType": "len",
+        "stream": false,
+        "addname": "",
+        "property": "payload",
+        "x": 2910,
+        "y": 900,
+        "wires": [
+            [
+                "ce5978fb26c4cfe7"
+            ]
+        ]
+    },
+    {
+        "id": "78aa4b3a9964b308",
+        "type": "change",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "  {\t   \"identifier\": payload.ORDER_ID,\t   \"notifyUser\": false,\t\t   \"messageToUser\": \"Your order has been deleted\"\t}",
+                "tot": "jsonata"
+            },
+            {
+                "t": "set",
+                "p": "tempPayload",
+                "pt": "msg",
+                "to": "payload",
+                "tot": "msg",
+                "dc": true
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 3320,
+        "y": 900,
+        "wires": [
+            [
+                "15413f60363e7f56",
+                "e80de94f418ab1b3",
+                "bc3d56da6e2edd18"
+            ]
+        ]
+    },
+    {
+        "id": "e1f7e983cc54c058",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "debug 38",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3540,
+        "y": 980,
+        "wires": []
+    },
+    {
+        "id": "e80de94f418ab1b3",
+        "type": "http request",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "",
+        "method": "POST",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "https://internal-api.bfy.benify.net/legacy/order/v1/supplier/benefitOrder/delete",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "basic",
+        "senderr": false,
+        "headers": [],
+        "x": 3110,
+        "y": 980,
+        "wires": [
+            [
+                "e1f7e983cc54c058",
+                "23e5787e0645ba20"
+            ]
+        ]
+    },
+    {
+        "id": "09f092c8f8016fc0",
+        "type": "inject",
+        "z": "31ae4ff7eda93dc5",
+        "g": "eda8c02d8ad4fa7e",
+        "name": "Create Order",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "",
+        "topic": "Read Excel to JSON",
+        "payload": "",
+        "payloadType": "str",
+        "x": 2550,
+        "y": 160,
+        "wires": [
+            [
+                "8fd8076ab26dfe03"
+            ]
+        ]
+    },
+    {
+        "id": "8fd8076ab26dfe03",
+        "type": "file in",
+        "z": "31ae4ff7eda93dc5",
+        "g": "eda8c02d8ad4fa7e",
+        "name": "read a spreadsheet file as binary buffer",
+        "filename": "C:\\Users\\felbem\\OneDrive - Benify\\Desktop\\EV Cars - Shell\\Create.xlsx",
+        "filenameType": "str",
+        "format": "",
+        "chunk": false,
+        "sendError": false,
+        "allProps": false,
+        "x": 2910,
+        "y": 160,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "400e973e55ff239a",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "eda8c02d8ad4fa7e",
+        "name": "",
+        "active": false,
+        "console": "false",
+        "complete": "payload.SheetNames",
+        "x": 3480,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "5e0e4c157d593944",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "eda8c02d8ad4fa7e",
+        "name": "",
+        "active": false,
+        "console": "false",
+        "complete": "false",
+        "x": 3530,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "f554a6345beb7947",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "eda8c02d8ad4fa7e",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3530,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "2f075c1092717e50",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "eda8c02d8ad4fa7e",
+        "name": "",
+        "active": false,
+        "console": "false",
+        "complete": "false",
+        "x": 3530,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "3d235ead9fde0c2b",
+        "type": "comment",
+        "z": "31ae4ff7eda93dc5",
+        "g": "eda8c02d8ad4fa7e",
+        "name": "Create Orders Step 2 - LeasePlan API",
+        "info": "",
+        "x": 3010,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "c67b0f85045fead8",
+        "type": "split",
+        "z": "31ae4ff7eda93dc5",
+        "g": "eda8c02d8ad4fa7e",
+        "name": "",
+        "splt": "\\n",
+        "spltType": "str",
+        "arraySplt": 1,
+        "arraySpltType": "len",
+        "stream": false,
+        "addname": "",
+        "x": 3170,
+        "y": 400,
+        "wires": [
+            [
+                "55944f2fb620f744"
+            ]
+        ]
+    },
+    {
+        "id": "55944f2fb620f744",
+        "type": "change",
+        "z": "31ae4ff7eda93dc5",
+        "g": "eda8c02d8ad4fa7e",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "\t  {\t    \"user\":{\t        \"identifier\": payload.BENIFY_ID\t        },\t    \"benefit\": \"greenCarCreateNodeRed\",\t    \"delivered\": null,\t    \"lastActive\": null,\t    \"elements\": [\t      {\t        \"key\": \"cost\",\t        \"value\": payload.MONTHLY_COST\t      },\t      {\t        \"key\": \"vehicleDescription\",\t        \"value\": payload.VEHICLE_DESCRIPTION\t      },\t\t            {\t        \"key\": \"quoteRef\",\t        \"value\": payload.QUOTE_REFERENCE\t      }\t    ],\t    \"messageToUser\": \"Your order has been created\"\t  }\t\t  ",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 3320,
+        "y": 400,
+        "wires": [
+            [
+                "f554a6345beb7947",
+                "cad14213bce362fb"
+            ]
+        ]
+    },
+    {
+        "id": "269c36f65dff1f2f",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "eda8c02d8ad4fa7e",
+        "name": "debug 39",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3540,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "cad14213bce362fb",
+        "type": "http request",
+        "z": "31ae4ff7eda93dc5",
+        "g": "eda8c02d8ad4fa7e",
+        "name": "",
+        "method": "POST",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "https://internal-api.bfy.benify.net/legacy/order/v1/supplier/benefitOrder/create",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "basic",
+        "senderr": false,
+        "headers": [],
+        "x": 3170,
+        "y": 480,
+        "wires": [
+            [
+                "269c36f65dff1f2f"
+            ]
+        ]
+    },
+    {
+        "id": "56984cdee21a2443",
+        "type": "change",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "V3",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "(\t  $startOfThisMonth := $fromMillis($floor($toMillis($now()) / 86400000) * 86400000, '[Y0001]-[M01]-01');\t  $startOfNextMonth := $fromMillis($floor(($toMillis($startOfThisMonth) / 86400000 + 31)) * 86400000, '[Y0001]-[M01]-01');\t  $lastDayOfThisMonth := $fromMillis($toMillis($startOfNextMonth) - 86400000, '[Y0001]-[M01]-[D01]');\t  \t  $exists(payload.End_Date) ? {\t    \"identifier\": payload.Order_ID,\t    \"notifyUser\": false,\t    \"lastActive\": $lastDayOfThisMonth,\t    \"elements\": [\t      {\t        \"key\": \"regno\",\t        \"value\": payload.Reg_No\t      },\t      {\t        \"key\": \"model\",\t        \"value\": payload.Model\t      },\t      {\t        \"key\": \"make\",\t        \"value\": payload.Make\t      }\t    ],\t    \"messageToUser\": \"Your order has been updated with an end date\"\t  } : {\t    \"identifier\": payload.Order_ID,\t    \"notifyUser\": false,\t    \"delivered\": $startOfNextMonth,\t    \"elements\": [\t      {\t        \"key\": \"regno\",\t        \"value\": payload.Reg_No\t      },\t      {\t        \"key\": \"model\",\t        \"value\": payload.Model\t      },\t      {\t        \"key\": \"make\",\t        \"value\": payload.Make\t      }\t    ],\t    \"messageToUser\": \"Your order has been updated\"\t  }\t)",
+                "tot": "jsonata"
+            },
+            {
+                "t": "set",
+                "p": "tempPayload",
+                "pt": "msg",
+                "to": "payload",
+                "tot": "msg",
+                "dc": true
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 3350,
+        "y": 1800,
+        "wires": [
+            [
+                "4f6288735e28e50e",
+                "fb67c4ba35549899",
+                "a7144be159d8734b"
+            ]
+        ]
+    },
+    {
+        "id": "bc7406d0964ede44",
+        "type": "comment",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "Comments",
+        "info": "This flow cancels the orders, this trigger should only run before an order is active when an end user regrets their purchase on leaseplans side. \nTODOs:\nImplement fetch from SFTP\nDecide together with client/supplier when the flow should be triggered automatically. ",
+        "x": 3560,
+        "y": 580,
+        "wires": []
+    },
+    {
+        "id": "82aefa686b8d4b6b",
+        "type": "comment",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "Comments",
+        "info": "This flow sets the delivery date and the end date (only when the order should become deactivated this month) It also populates some elements within the order (only for end user experience).\nTODOs:\nImplement fetch from SFTP\nDecide together with client/supplier when the flow should be triggered automatically. ",
+        "x": 3580,
+        "y": 1480,
+        "wires": []
+    },
+    {
+        "id": "8d11365a288b9699",
+        "type": "book",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "",
+        "raw": false,
+        "x": 2830,
+        "y": 1620,
+        "wires": [
+            [
+                "207a7e6c2e2b0288",
+                "6692d98b39a9de68"
+            ]
+        ]
+    },
+    {
+        "id": "2727fa047a1165c2",
+        "type": "book",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "",
+        "raw": false,
+        "x": 2810,
+        "y": 720,
+        "wires": [
+            [
+                "a0d85d1502c6a739",
+                "92710fb50124fe83"
+            ]
+        ]
+    },
+    {
+        "id": "27a3ccbed8680916",
+        "type": "book",
+        "z": "31ae4ff7eda93dc5",
+        "g": "eda8c02d8ad4fa7e",
+        "name": "",
+        "raw": false,
+        "x": 2810,
+        "y": 220,
+        "wires": [
+            [
+                "400e973e55ff239a",
+                "2bca3f91db02060c"
+            ]
+        ]
+    },
+    {
+        "id": "6692d98b39a9de68",
+        "type": "sheet",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "",
+        "sheetName": "Sheet1",
+        "x": 2830,
+        "y": 1680,
+        "wires": [
+            [
+                "4de2f91925becb65",
+                "0e59f0914985dffe",
+                "60a6c6761b18d298"
+            ]
+        ]
+    },
+    {
+        "id": "92710fb50124fe83",
+        "type": "sheet",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "",
+        "sheetName": "Sheet1",
+        "x": 2810,
+        "y": 780,
+        "wires": [
+            [
+                "aa343183fc145193",
+                "c379f705bfe6bec1",
+                "96ae2edfe95c9a3b"
+            ]
+        ]
+    },
+    {
+        "id": "2bca3f91db02060c",
+        "type": "sheet",
+        "z": "31ae4ff7eda93dc5",
+        "g": "eda8c02d8ad4fa7e",
+        "name": "",
+        "sheetName": "Sheet1",
+        "x": 2810,
+        "y": 280,
+        "wires": [
+            [
+                "242e0444838b4eda",
+                "7428ee6631aeac1c",
+                "2f075c1092717e50"
+            ]
+        ]
+    },
+    {
+        "id": "4de2f91925becb65",
+        "type": "cell",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "",
+        "address": "A1",
+        "dataType": "w",
+        "x": 2990,
+        "y": 1740,
+        "wires": [
+            [
+                "9010fb08a98169f8"
+            ]
+        ]
+    },
+    {
+        "id": "aa343183fc145193",
+        "type": "cell",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "",
+        "address": "A1",
+        "dataType": "w",
+        "x": 2970,
+        "y": 840,
+        "wires": [
+            [
+                "3a80c474d180abc9"
+            ]
+        ]
+    },
+    {
+        "id": "242e0444838b4eda",
+        "type": "cell",
+        "z": "31ae4ff7eda93dc5",
+        "g": "eda8c02d8ad4fa7e",
+        "name": "",
+        "address": "A1",
+        "dataType": "w",
+        "x": 2970,
+        "y": 340,
+        "wires": [
+            [
+                "5e0e4c157d593944"
+            ]
+        ]
+    },
+    {
+        "id": "0e59f0914985dffe",
+        "type": "sheet-to-json",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "",
+        "raw": "true",
+        "range": "",
+        "header": "default",
+        "blankrows": true,
+        "x": 2830,
+        "y": 1800,
+        "wires": [
+            [
+                "a2944dffa0e20572"
+            ]
+        ]
+    },
+    {
+        "id": "c379f705bfe6bec1",
+        "type": "sheet-to-json",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "",
+        "raw": "true",
+        "range": "",
+        "header": "default",
+        "blankrows": true,
+        "x": 2770,
+        "y": 900,
+        "wires": [
+            [
+                "329d7df62c57636e"
+            ]
+        ]
+    },
+    {
+        "id": "7428ee6631aeac1c",
+        "type": "sheet-to-json",
+        "z": "31ae4ff7eda93dc5",
+        "g": "eda8c02d8ad4fa7e",
+        "name": "",
+        "raw": "true",
+        "range": "",
+        "header": "default",
+        "blankrows": true,
+        "x": 2990,
+        "y": 400,
+        "wires": [
+            [
+                "c67b0f85045fead8"
+            ]
+        ]
+    },
+    {
+        "id": "e0b5fb13bbef6dd6",
+        "type": "switch",
+        "z": "31ae4ff7eda93dc5",
+        "g": "7109ae25acc6ae6b",
+        "name": "Verify event from correct customer",
+        "property": "payload.data.companyIdentifier",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "bfy:c:10001050",
+                "vt": "str"
+            },
+            {
+                "t": "else"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 340,
+        "y": 140,
+        "wires": [
+            [
+                "18c80a7bd083653d"
+            ],
+            [
+                "ba36172237fe6d86"
+            ]
+        ]
+    },
+    {
+        "id": "18c80a7bd083653d",
+        "type": "switch",
+        "z": "31ae4ff7eda93dc5",
+        "g": "7109ae25acc6ae6b",
+        "name": "Verify event from correct SFTP folder",
+        "property": "payload.data.filePath",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "/toBenify/",
+                "vt": "str"
+            },
+            {
+                "t": "else"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 690,
+        "y": 140,
+        "wires": [
+            [
+                "f49eb0f7fcdd4702",
+                "9bd8de9717c15698"
+            ],
+            [
+                "9bf7c71a332cedfb"
+            ]
+        ]
+    },
+    {
+        "id": "ba36172237fe6d86",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "7109ae25acc6ae6b",
+        "name": "companyIdentifier is incorrect, stop flow",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 660,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "9bf7c71a332cedfb",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "7109ae25acc6ae6b",
+        "name": "filePath is incorrect, stop flow",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1000,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "6dfe71ebd1c82f21",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "7109ae25acc6ae6b",
+        "name": "debug 80",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 780,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "cff911f998641cb0",
+        "type": "NATS in",
+        "z": "31ae4ff7eda93dc5",
+        "g": "7109ae25acc6ae6b",
+        "name": "File service (create), company: bfy:g:10000016.bfy:c:10001050",
+        "server": "8b0555a0cd1588b7",
+        "topic": "file-service.v1.create.bfy_g_10000016.bfy_c_10001050",
+        "deliveryTopic": "",
+        "stream": "",
+        "maxRetries": 30,
+        "useJetstream": false,
+        "x": 430,
+        "y": 80,
+        "wires": [
+            [
+                "6dfe71ebd1c82f21",
+                "18c80a7bd083653d"
+            ]
+        ]
+    },
+    {
+        "id": "b5a5457b6d3f5376",
+        "type": "S3 Get",
+        "z": "31ae4ff7eda93dc5",
+        "g": "a425c09f297fd936",
+        "name": "",
+        "server": "a7927262fbe13cdc",
+        "fileName": "",
+        "objectKey": "",
+        "decompress": false,
+        "x": 980,
+        "y": 500,
+        "wires": [
+            [
+                "a7c7d6021e7ac4eb",
+                "a81d9b1b01901d3f"
+            ]
+        ]
+    },
+    {
+        "id": "db841f239214e384",
+        "type": "change",
+        "z": "31ae4ff7eda93dc5",
+        "name": "Set S3 configuration",
+        "rules": [
+            {
+                "t": "set",
+                "p": "fileName",
+                "pt": "msg",
+                "to": "payload.data.fileName",
+                "tot": "msg"
+            },
+            {
+                "t": "set",
+                "p": "objectKey",
+                "pt": "msg",
+                "to": "payload.data.externalStorageIdentifier",
+                "tot": "msg"
+            },
+            {
+                "t": "set",
+                "p": "bucketName",
+                "pt": "msg",
+                "to": "payload.data.bucketName",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 440,
+        "y": 360,
+        "wires": [
+            [
+                "95fe9f36c56ca5db",
+                "f5e46432f4be4cbd"
+            ]
+        ]
+    },
+    {
+        "id": "d37f93428eef6a6a",
+        "type": "change",
+        "z": "31ae4ff7eda93dc5",
+        "g": "a425c09f297fd936",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "decrypted",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1380,
+        "y": 500,
+        "wires": [
+            [
+                "33159f3cb790daf2",
+                "396e45ca6906d35e"
+            ]
+        ]
+    },
+    {
+        "id": "f49eb0f7fcdd4702",
+        "type": "switch",
+        "z": "31ae4ff7eda93dc5",
+        "g": "7109ae25acc6ae6b",
+        "name": "",
+        "property": "payload.data.fileName",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "cont",
+                "v": "ShellBenify_DeliveryTermination_",
+                "vt": "str"
+            },
+            {
+                "t": "cont",
+                "v": "ShellBenify_Cancellation_",
+                "vt": "str"
+            }
+        ],
+        "checkall": "false",
+        "repair": false,
+        "outputs": 2,
+        "x": 1070,
+        "y": 140,
+        "wires": [
+            [
+                "063116e47823108b"
+            ],
+            [
+                "728408b100db1abc",
+                "d8a551148e293071"
+            ]
+        ]
+    },
+    {
+        "id": "22f3703daaada7bb",
+        "type": "S3 Get",
+        "z": "31ae4ff7eda93dc5",
+        "g": "8eb679fddebe4b3d",
+        "name": "",
+        "server": "a7927262fbe13cdc",
+        "fileName": "",
+        "objectKey": "",
+        "decompress": false,
+        "x": 960,
+        "y": 1280,
+        "wires": [
+            [
+                "fc288942f75b49cf",
+                "4ff7e869776f7236"
+            ]
+        ]
+    },
+    {
+        "id": "95612a8573b96717",
+        "type": "change",
+        "z": "31ae4ff7eda93dc5",
+        "name": "Set S3 configuration",
+        "rules": [
+            {
+                "t": "set",
+                "p": "fileName",
+                "pt": "msg",
+                "to": "payload.data.fileName",
+                "tot": "msg"
+            },
+            {
+                "t": "set",
+                "p": "objectKey",
+                "pt": "msg",
+                "to": "payload.data.externalStorageIdentifier",
+                "tot": "msg"
+            },
+            {
+                "t": "set",
+                "p": "bucketName",
+                "pt": "msg",
+                "to": "payload.data.bucketName",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 360,
+        "y": 1180,
+        "wires": [
+            [
+                "87b48827fb8804c2",
+                "f5e46432f4be4cbd"
+            ]
+        ]
+    },
+    {
+        "id": "d0ddb8f98fe17f88",
+        "type": "change",
+        "z": "31ae4ff7eda93dc5",
+        "g": "8eb679fddebe4b3d",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "decrypted",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1400,
+        "y": 1280,
+        "wires": [
+            [
+                "ad8e3faa0677b89c",
+                "0034f171d855727b"
+            ]
+        ]
+    },
+    {
+        "id": "ad8e3faa0677b89c",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "8eb679fddebe4b3d",
+        "name": "debug 82",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1460,
+        "y": 1340,
+        "wires": []
+    },
+    {
+        "id": "d8a551148e293071",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "7109ae25acc6ae6b",
+        "name": "debug 84",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1140,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "9bd8de9717c15698",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "7109ae25acc6ae6b",
+        "name": "debug 85",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 960,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "f5e46432f4be4cbd",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "name": "debug 86",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 640,
+        "y": 560,
+        "wires": []
+    },
+    {
+        "id": "33159f3cb790daf2",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "a425c09f297fd936",
+        "name": "debug 87",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1420,
+        "y": 560,
+        "wires": []
+    },
+    {
+        "id": "cf7b18a4d54ce61c",
+        "type": "S3 Get",
+        "z": "31ae4ff7eda93dc5",
+        "g": "546f2e3c11bd24af",
+        "name": "",
+        "server": "a7927262fbe13cdc",
+        "fileName": "",
+        "objectKey": "",
+        "decompress": true,
+        "x": 980,
+        "y": 700,
+        "wires": [
+            [
+                "e58083c46420c229",
+                "4f2e6f2a14a73a6e"
+            ]
+        ]
+    },
+    {
+        "id": "e0fcbc5cd5aa6302",
+        "type": "change",
+        "z": "31ae4ff7eda93dc5",
+        "g": "546f2e3c11bd24af",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "decrypted",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1400,
+        "y": 700,
+        "wires": [
+            [
+                "92452666136d8afa",
+                "8575b12a50bd5f3d"
+            ]
+        ]
+    },
+    {
+        "id": "92452666136d8afa",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "546f2e3c11bd24af",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1420,
+        "y": 760,
+        "wires": []
+    },
+    {
+        "id": "95fe9f36c56ca5db",
+        "type": "switch",
+        "z": "31ae4ff7eda93dc5",
+        "name": "",
+        "property": "payload.data.compression",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "NONE",
+                "vt": "str"
+            },
+            {
+                "t": "else"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 710,
+        "y": 500,
+        "wires": [
+            [
+                "b5a5457b6d3f5376"
+            ],
+            [
+                "cf7b18a4d54ce61c"
+            ]
+        ]
+    },
+    {
+        "id": "a9fb143b50420306",
+        "type": "S3 Get",
+        "z": "31ae4ff7eda93dc5",
+        "g": "f168d0520724356d",
+        "name": "",
+        "server": "a7927262fbe13cdc",
+        "fileName": "",
+        "objectKey": "",
+        "decompress": true,
+        "x": 960,
+        "y": 1480,
+        "wires": [
+            [
+                "b113352f674e6153",
+                "f3a92e8ecd0a10c3"
+            ]
+        ]
+    },
+    {
+        "id": "8fac31d5a48c943f",
+        "type": "change",
+        "z": "31ae4ff7eda93dc5",
+        "g": "f168d0520724356d",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "decrypted",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1400,
+        "y": 1480,
+        "wires": [
+            [
+                "9d8db5ac4a1aa13d",
+                "92ffe5d8f4ecae82"
+            ]
+        ]
+    },
+    {
+        "id": "9d8db5ac4a1aa13d",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "f168d0520724356d",
+        "name": "debug 5",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1440,
+        "y": 1540,
+        "wires": []
+    },
+    {
+        "id": "87b48827fb8804c2",
+        "type": "switch",
+        "z": "31ae4ff7eda93dc5",
+        "name": "",
+        "property": "payload.data.compression",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "NONE",
+                "vt": "str"
+            },
+            {
+                "t": "else"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 670,
+        "y": 1380,
+        "wires": [
+            [
+                "22f3703daaada7bb"
+            ],
+            [
+                "a9fb143b50420306"
+            ]
+        ]
+    },
+    {
+        "id": "e956528b2fcc8445",
+        "type": "switch",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "Retry",
+        "property": "retryCount",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "gte",
+                "v": "50",
+                "vt": "str"
+            },
+            {
+                "t": "lt",
+                "v": "50",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 3190,
+        "y": 2060,
+        "wires": [
+            [
+                "8fe5689781dfa9a6"
+            ],
+            [
+                "dad67117b53f58ed",
+                "77534c72e8f31d2d"
+            ]
+        ]
+    },
+    {
+        "id": "dad67117b53f58ed",
+        "type": "change",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "Retrying",
+        "rules": [
+            {
+                "t": "set",
+                "p": "retryCount",
+                "pt": "msg",
+                "to": "retryCount+1",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 3220,
+        "y": 2140,
+        "wires": [
+            [
+                "52134f6cc4e39380"
+            ]
+        ]
+    },
+    {
+        "id": "5b8959aee98aa0de",
+        "type": "change",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "retryCount",
+                "pt": "msg",
+                "to": "0",
+                "tot": "num"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 3150,
+        "y": 1800,
+        "wires": [
+            [
+                "56984cdee21a2443"
+            ]
+        ]
+    },
+    {
+        "id": "7a673fb87d542e96",
+        "type": "switch",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "StatusCode",
+        "property": "statusCode",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "200",
+                "vt": "num"
+            },
+            {
+                "t": "eq",
+                "v": "503",
+                "vt": "num"
+            },
+            {
+                "t": "else"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 3,
+        "x": 3210,
+        "y": 1960,
+        "wires": [
+            [
+                "8fe5689781dfa9a6"
+            ],
+            [
+                "e956528b2fcc8445"
+            ],
+            [
+                "f14483c8359ae29d"
+            ]
+        ]
+    },
+    {
+        "id": "f14483c8359ae29d",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "Error Calling Order API",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3600,
+        "y": 1960,
+        "wires": []
+    },
+    {
+        "id": "77534c72e8f31d2d",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "Retry",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3510,
+        "y": 2080,
+        "wires": []
+    },
+    {
+        "id": "23e5787e0645ba20",
+        "type": "switch",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "StatusCode",
+        "property": "statusCode",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "200",
+                "vt": "num"
+            },
+            {
+                "t": "eq",
+                "v": "503",
+                "vt": "num"
+            },
+            {
+                "t": "else"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 3,
+        "x": 3130,
+        "y": 1060,
+        "wires": [
+            [],
+            [
+                "7e811bfe10233f57"
+            ],
+            [
+                "c5f260d297a86619"
+            ]
+        ]
+    },
+    {
+        "id": "7e811bfe10233f57",
+        "type": "switch",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "Retry",
+        "property": "retryCount",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "gte",
+                "v": "50",
+                "vt": "str"
+            },
+            {
+                "t": "lt",
+                "v": "50",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 3150,
+        "y": 1140,
+        "wires": [
+            [
+                "e1f7e983cc54c058"
+            ],
+            [
+                "a462f67a4974dc6f",
+                "63d30b0cfaac708b"
+            ]
+        ]
+    },
+    {
+        "id": "a462f67a4974dc6f",
+        "type": "change",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "Retrying",
+        "rules": [
+            {
+                "t": "set",
+                "p": "retryCount",
+                "pt": "msg",
+                "to": "retryCount+1",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 3160,
+        "y": 1240,
+        "wires": [
+            [
+                "5d93e134d2a12721"
+            ]
+        ]
+    },
+    {
+        "id": "c5f260d297a86619",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "Error Calling Order API",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3640,
+        "y": 1060,
+        "wires": []
+    },
+    {
+        "id": "63d30b0cfaac708b",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "Retry",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3610,
+        "y": 1140,
+        "wires": []
+    },
+    {
+        "id": "ce5978fb26c4cfe7",
+        "type": "change",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "retryCount",
+                "pt": "msg",
+                "to": "0",
+                "tot": "num"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 3090,
+        "y": 900,
+        "wires": [
+            [
+                "78aa4b3a9964b308"
+            ]
+        ]
+    },
+    {
+        "id": "a7144be159d8734b",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "tempPayload",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "tempPayload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3570,
+        "y": 1820,
+        "wires": []
+    },
+    {
+        "id": "7e98648de59dba5e",
+        "type": "change",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "tempPayload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 2960,
+        "y": 1960,
+        "wires": [
+            [
+                "fb67c4ba35549899"
+            ]
+        ]
+    },
+    {
+        "id": "fc6c484fba89986e",
+        "type": "change",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "tempPayload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 2880,
+        "y": 1080,
+        "wires": [
+            [
+                "e80de94f418ab1b3"
+            ]
+        ]
+    },
+    {
+        "id": "bc3d56da6e2edd18",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "tempPayload",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "tempPayload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3530,
+        "y": 940,
+        "wires": []
+    },
+    {
+        "id": "52134f6cc4e39380",
+        "type": "delay",
+        "z": "31ae4ff7eda93dc5",
+        "g": "c0469a7c0c21b812",
+        "name": "",
+        "pauseType": "rate",
+        "timeout": "5",
+        "timeoutUnits": "seconds",
+        "rate": "1",
+        "nbRateUnits": "5",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": false,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 2980,
+        "y": 2040,
+        "wires": [
+            [
+                "7e98648de59dba5e"
+            ]
+        ]
+    },
+    {
+        "id": "5d93e134d2a12721",
+        "type": "delay",
+        "z": "31ae4ff7eda93dc5",
+        "g": "4d87af27370d200a",
+        "name": "",
+        "pauseType": "rate",
+        "timeout": "5",
+        "timeoutUnits": "seconds",
+        "rate": "1",
+        "nbRateUnits": "5",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": false,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 2920,
+        "y": 1160,
+        "wires": [
+            [
+                "fc6c484fba89986e"
+            ]
+        ]
+    },
+    {
+        "id": "a7c7d6021e7ac4eb",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "a425c09f297fd936",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload.data",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1050,
+        "y": 560,
+        "wires": []
+    },
+    {
+        "id": "e58083c46420c229",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "546f2e3c11bd24af",
+        "name": "debug 4",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload.data",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1070,
+        "y": 780,
+        "wires": []
+    },
+    {
+        "id": "fc288942f75b49cf",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "8eb679fddebe4b3d",
+        "name": "debug 7",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1050,
+        "y": 1340,
+        "wires": []
+    },
+    {
+        "id": "b113352f674e6153",
+        "type": "debug",
+        "z": "31ae4ff7eda93dc5",
+        "g": "f168d0520724356d",
+        "name": "debug 8",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload.data",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1050,
+        "y": 1560,
+        "wires": []
+    },
+    {
+        "id": "a81d9b1b01901d3f",
+        "type": "subflow:4ae9e849b3b14ee8",
+        "z": "31ae4ff7eda93dc5",
+        "g": "a425c09f297fd936",
+        "name": "Decrypt Message",
+        "x": 1170,
+        "y": 500,
+        "wires": [
+            [
+                "d37f93428eef6a6a"
+            ]
+        ]
+    },
+    {
+        "id": "4ff7e869776f7236",
+        "type": "subflow:4ae9e849b3b14ee8",
+        "z": "31ae4ff7eda93dc5",
+        "g": "8eb679fddebe4b3d",
+        "name": "",
+        "x": 1170,
+        "y": 1280,
+        "wires": [
+            [
+                "d0ddb8f98fe17f88"
+            ]
+        ]
+    },
+    {
+        "id": "4f2e6f2a14a73a6e",
+        "type": "subflow:4ae9e849b3b14ee8",
+        "z": "31ae4ff7eda93dc5",
+        "g": "546f2e3c11bd24af",
+        "name": "",
+        "x": 1190,
+        "y": 700,
+        "wires": [
+            [
+                "e0fcbc5cd5aa6302"
+            ]
+        ]
+    },
+    {
+        "id": "f3a92e8ecd0a10c3",
+        "type": "subflow:4ae9e849b3b14ee8",
+        "z": "31ae4ff7eda93dc5",
+        "g": "f168d0520724356d",
+        "name": "",
+        "x": 1170,
+        "y": 1480,
+        "wires": [
+            [
+                "8fac31d5a48c943f"
+            ]
+        ]
     }
 ]
